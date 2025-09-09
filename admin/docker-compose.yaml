@@ -1,0 +1,47 @@
+
+services:
+  admin:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/var/www/html
+    depends_on:
+      - admin_db
+    networks:
+      - app
+  admin_db:
+    image: mysql
+    restart: always
+    ports:
+      - "3306:3306"
+    env_file: .env
+    volumes:
+    #   - ./database/scripts/:/docker-entrypoint-initdb.d/
+      - admin_db_data:/var/lib/mysql/
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: ${DB_USERNAME}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      MYSQL_DATABASE: ${DB_DATABASE}
+    networks:
+      - app
+
+  queue-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: php artisan queue:work rabbitmq --sleep=3 --tries=3
+    restart: always
+    depends_on:
+      - admin_db
+    networks:
+      - app
+volumes:
+  admin_db_data:
+
+networks:
+  app:
+

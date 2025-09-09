@@ -1,0 +1,369 @@
+2025-05-20 01:13:37,834 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 01:13:37,835 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 01:13:37,839 INFO supervisord started with pid 1
+2025-05-20 01:13:38,845 INFO spawned: 'laravel-worker_00' with pid 40
+2025-05-20 01:13:39,849 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:13:45,190 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:13:46,194 INFO spawned: 'laravel-worker_00' with pid 45
+2025-05-20 01:13:47,199 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:13:51,168 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:13:52,172 INFO spawned: 'laravel-worker_00' with pid 50
+2025-05-20 01:13:53,172 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:13:57,020 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:13:58,023 INFO spawned: 'laravel-worker_00' with pid 55
+2025-05-20 01:13:59,026 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:03,321 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:04,326 INFO spawned: 'laravel-worker_00' with pid 60
+2025-05-20 01:14:05,329 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:09,913 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:10,917 INFO spawned: 'laravel-worker_00' with pid 65
+2025-05-20 01:14:11,922 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:15,761 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:16,764 INFO spawned: 'laravel-worker_00' with pid 70
+2025-05-20 01:14:17,768 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:21,859 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:22,865 INFO spawned: 'laravel-worker_00' with pid 75
+2025-05-20 01:14:23,868 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:29,206 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:30,210 INFO spawned: 'laravel-worker_00' with pid 80
+2025-05-20 01:14:31,213 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:36,875 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:37,880 INFO spawned: 'laravel-worker_00' with pid 85
+2025-05-20 01:14:38,883 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:44,357 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:45,362 INFO spawned: 'laravel-worker_00' with pid 90
+2025-05-20 01:14:46,364 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:50,869 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:51,873 INFO spawned: 'laravel-worker_00' with pid 95
+2025-05-20 01:14:52,876 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:14:56,864 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:14:57,869 INFO spawned: 'laravel-worker_00' with pid 100
+2025-05-20 01:14:58,875 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:15:02,554 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:15:03,558 INFO spawned: 'laravel-worker_00' with pid 105
+2025-05-20 01:15:04,562 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:15:11,071 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:15:12,078 INFO spawned: 'laravel-worker_00' with pid 110
+2025-05-20 01:15:13,084 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:15:22,907 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:15:23,911 INFO spawned: 'laravel-worker_00' with pid 115
+2025-05-20 01:15:24,913 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:15:33,161 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:15:34,169 INFO spawned: 'laravel-worker_00' with pid 120
+2025-05-20 01:15:35,174 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:15:41,438 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:15:42,445 INFO spawned: 'laravel-worker_00' with pid 125
+2025-05-20 01:15:43,450 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:15:48,525 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:15:49,530 INFO spawned: 'laravel-worker_00' with pid 130
+2025-05-20 01:15:50,533 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:15:56,177 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:15:57,180 INFO spawned: 'laravel-worker_00' with pid 135
+2025-05-20 01:15:58,183 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:16:02,941 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:16:03,946 INFO spawned: 'laravel-worker_00' with pid 140
+2025-05-20 01:16:04,949 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:16:10,725 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:16:11,729 INFO spawned: 'laravel-worker_00' with pid 145
+2025-05-20 01:16:12,731 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:16:19,831 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:16:20,835 INFO spawned: 'laravel-worker_00' with pid 150
+2025-05-20 01:16:21,837 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:16:27,509 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:16:28,512 INFO spawned: 'laravel-worker_00' with pid 155
+2025-05-20 01:16:29,515 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:16:35,802 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:16:36,805 INFO spawned: 'laravel-worker_00' with pid 160
+2025-05-20 01:16:37,810 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:16:44,192 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:16:45,198 INFO spawned: 'laravel-worker_00' with pid 165
+2025-05-20 01:16:46,214 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:16:51,812 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:16:52,814 INFO spawned: 'laravel-worker_00' with pid 170
+2025-05-20 01:16:53,818 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:16:58,408 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:16:59,412 INFO spawned: 'laravel-worker_00' with pid 175
+2025-05-20 01:17:00,415 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:17:06,791 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:17:07,798 INFO spawned: 'laravel-worker_00' with pid 180
+2025-05-20 01:17:08,804 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:17:18,599 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:17:19,605 INFO spawned: 'laravel-worker_00' with pid 185
+2025-05-20 01:17:20,610 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:17:29,680 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:17:30,685 INFO spawned: 'laravel-worker_00' with pid 190
+2025-05-20 01:17:31,688 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:17:38,388 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:17:39,392 INFO spawned: 'laravel-worker_00' with pid 195
+2025-05-20 01:17:40,395 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:17:46,199 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:17:47,205 INFO spawned: 'laravel-worker_00' with pid 200
+2025-05-20 01:17:48,207 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:17:53,266 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:17:54,271 INFO spawned: 'laravel-worker_00' with pid 205
+2025-05-20 01:17:55,274 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:01,319 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:02,322 INFO spawned: 'laravel-worker_00' with pid 210
+2025-05-20 01:18:03,327 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:07,982 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:08,986 INFO spawned: 'laravel-worker_00' with pid 215
+2025-05-20 01:18:09,988 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:15,395 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:16,399 INFO spawned: 'laravel-worker_00' with pid 220
+2025-05-20 01:18:17,402 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:22,180 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:23,189 INFO spawned: 'laravel-worker_00' with pid 225
+2025-05-20 01:18:24,193 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:30,264 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:31,269 INFO spawned: 'laravel-worker_00' with pid 230
+2025-05-20 01:18:32,272 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:36,936 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:37,941 INFO spawned: 'laravel-worker_00' with pid 235
+2025-05-20 01:18:38,944 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:42,864 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:43,867 INFO spawned: 'laravel-worker_00' with pid 240
+2025-05-20 01:18:44,875 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:49,967 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:50,970 INFO spawned: 'laravel-worker_00' with pid 245
+2025-05-20 01:18:51,975 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:18:57,907 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:18:58,911 INFO spawned: 'laravel-worker_00' with pid 250
+2025-05-20 01:18:59,914 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:19:03,961 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:19:04,965 INFO spawned: 'laravel-worker_00' with pid 255
+2025-05-20 01:19:05,969 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:19:15,086 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:19:16,090 INFO spawned: 'laravel-worker_00' with pid 260
+2025-05-20 01:19:17,093 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:19:25,367 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:19:26,372 INFO spawned: 'laravel-worker_00' with pid 265
+2025-05-20 01:19:27,374 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:19:33,259 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:19:34,263 INFO spawned: 'laravel-worker_00' with pid 270
+2025-05-20 01:19:35,267 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:19:39,592 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:19:40,596 INFO spawned: 'laravel-worker_00' with pid 275
+2025-05-20 01:19:41,601 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:19:47,021 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:19:48,025 INFO spawned: 'laravel-worker_00' with pid 280
+2025-05-20 01:19:49,030 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:19:55,763 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:19:56,766 INFO spawned: 'laravel-worker_00' with pid 285
+2025-05-20 01:19:57,769 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:20:02,855 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:20:03,858 INFO spawned: 'laravel-worker_00' with pid 290
+2025-05-20 01:20:04,863 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:20:09,636 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:20:10,639 INFO spawned: 'laravel-worker_00' with pid 295
+2025-05-20 01:20:11,645 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:20:16,506 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:20:17,512 INFO spawned: 'laravel-worker_00' with pid 300
+2025-05-20 01:20:18,517 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:20:26,454 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:20:27,463 INFO spawned: 'laravel-worker_00' with pid 305
+2025-05-20 01:20:28,468 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:20:34,725 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:20:35,728 INFO spawned: 'laravel-worker_00' with pid 310
+2025-05-20 01:20:36,731 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:20:42,868 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:20:43,872 INFO spawned: 'laravel-worker_00' with pid 315
+2025-05-20 01:20:44,876 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:20:50,584 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:20:51,588 INFO spawned: 'laravel-worker_00' with pid 320
+2025-05-20 01:20:52,589 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:20:59,748 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:21:00,752 INFO spawned: 'laravel-worker_00' with pid 325
+2025-05-20 01:21:01,756 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:21:06,902 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:21:07,910 INFO spawned: 'laravel-worker_00' with pid 330
+2025-05-20 01:21:08,916 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:21:13,117 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:21:14,123 INFO spawned: 'laravel-worker_00' with pid 335
+2025-05-20 01:21:15,128 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:21:20,237 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:21:21,279 INFO spawned: 'laravel-worker_00' with pid 340
+2025-05-20 01:21:22,282 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:21:29,838 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:21:30,842 INFO spawned: 'laravel-worker_00' with pid 345
+2025-05-20 01:21:31,845 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:21:36,702 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:21:37,707 INFO spawned: 'laravel-worker_00' with pid 350
+2025-05-20 01:21:38,710 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:21:43,743 WARN exited: laravel-worker_00 (exit status 1; not expected)
+2025-05-20 01:21:44,747 INFO spawned: 'laravel-worker_00' with pid 355
+2025-05-20 01:21:45,750 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:25:47,044 WARN received SIGTERM indicating exit request
+2025-05-20 01:25:47,045 INFO waiting for laravel-worker_00 to die
+2025-05-20 01:25:47,836 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 01:37:04,139 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 01:37:04,140 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 01:37:04,148 INFO supervisord started with pid 1
+2025-05-20 01:37:05,158 INFO spawned: 'laravel-worker_00' with pid 39
+2025-05-20 01:37:06,162 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 01:39:18,335 WARN received SIGTERM indicating exit request
+2025-05-20 01:39:18,336 INFO waiting for laravel-worker_00 to die
+2025-05-20 01:39:19,198 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 11:47:52,868 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 11:47:52,869 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 11:47:52,877 INFO supervisord started with pid 1
+2025-05-20 11:47:53,888 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 11:47:54,893 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 12:04:34,239 WARN received SIGTERM indicating exit request
+2025-05-20 12:04:34,240 INFO waiting for laravel-worker_00 to die
+2025-05-20 12:04:34,768 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 12:05:00,762 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 12:05:00,763 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 12:05:00,777 INFO supervisord started with pid 1
+2025-05-20 12:05:01,786 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 12:05:02,789 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 12:20:07,373 WARN received SIGTERM indicating exit request
+2025-05-20 12:20:07,375 INFO waiting for laravel-worker_00 to die
+2025-05-20 12:20:08,449 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 12:22:48,504 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 12:22:48,504 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 12:22:48,512 INFO supervisord started with pid 1
+2025-05-20 12:22:49,526 INFO spawned: 'laravel-worker_00' with pid 40
+2025-05-20 12:22:50,531 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 12:27:58,937 WARN received SIGTERM indicating exit request
+2025-05-20 12:27:58,937 INFO waiting for laravel-worker_00 to die
+2025-05-20 12:27:59,783 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 12:36:13,589 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 12:36:13,590 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 12:36:13,595 INFO supervisord started with pid 1
+2025-05-20 12:36:14,601 INFO spawned: 'laravel-worker_00' with pid 39
+2025-05-20 12:36:15,609 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 12:41:35,243 WARN received SIGTERM indicating exit request
+2025-05-20 12:41:35,244 INFO waiting for laravel-worker_00 to die
+2025-05-20 12:41:35,735 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 12:44:29,810 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 12:44:29,811 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 12:44:29,816 INFO supervisord started with pid 1
+2025-05-20 12:44:30,824 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 12:44:31,826 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 12:52:06,616 WARN received SIGTERM indicating exit request
+2025-05-20 12:52:06,619 INFO waiting for laravel-worker_00 to die
+2025-05-20 12:52:07,112 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 12:54:39,144 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 12:54:39,145 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 12:54:39,152 INFO supervisord started with pid 1
+2025-05-20 12:54:40,158 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 12:54:41,162 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 13:01:49,744 WARN received SIGTERM indicating exit request
+2025-05-20 13:01:49,747 INFO waiting for laravel-worker_00 to die
+2025-05-20 13:01:50,357 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 13:12:36,963 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 13:12:36,963 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 13:12:36,968 INFO supervisord started with pid 1
+2025-05-20 13:12:37,979 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 13:12:38,983 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 13:13:20,036 WARN received SIGTERM indicating exit request
+2025-05-20 13:13:20,036 INFO waiting for laravel-worker_00 to die
+2025-05-20 13:13:20,501 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 13:13:37,853 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 13:13:37,854 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 13:13:37,860 INFO supervisord started with pid 1
+2025-05-20 13:13:38,868 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 13:13:39,871 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 13:18:44,278 WARN received SIGTERM indicating exit request
+2025-05-20 13:18:44,278 INFO waiting for laravel-worker_00 to die
+2025-05-20 13:18:44,999 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 13:22:03,287 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 13:22:03,287 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 13:22:03,292 INFO supervisord started with pid 1
+2025-05-20 13:22:04,304 INFO spawned: 'laravel-worker_00' with pid 50
+2025-05-20 13:22:05,307 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 13:34:44,268 WARN received SIGTERM indicating exit request
+2025-05-20 13:34:44,271 INFO waiting for laravel-worker_00 to die
+2025-05-20 13:34:45,449 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 13:37:41,753 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 13:37:41,756 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 13:37:41,771 INFO supervisord started with pid 1
+2025-05-20 13:37:42,780 INFO spawned: 'laravel-worker_00' with pid 50
+2025-05-20 13:37:43,783 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 13:53:44,172 INFO exited: laravel-worker_00 (exit status 0; expected)
+2025-05-20 13:53:45,179 INFO spawned: 'laravel-worker_00' with pid 55
+2025-05-20 13:53:46,186 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 14:00:27,724 WARN received SIGTERM indicating exit request
+2025-05-20 14:00:27,727 INFO waiting for laravel-worker_00 to die
+2025-05-20 14:00:28,573 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 14:03:36,852 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 14:03:36,852 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 14:03:36,858 INFO supervisord started with pid 1
+2025-05-20 14:03:37,866 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 14:03:38,871 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 14:13:15,605 WARN received SIGTERM indicating exit request
+2025-05-20 14:13:15,607 INFO waiting for laravel-worker_00 to die
+2025-05-20 14:13:16,267 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 14:37:26,446 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 14:37:26,447 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 14:37:26,456 INFO supervisord started with pid 1
+2025-05-20 14:37:27,464 INFO spawned: 'laravel-worker_00' with pid 46
+2025-05-20 14:37:28,472 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 14:51:36,621 WARN received SIGTERM indicating exit request
+2025-05-20 14:51:36,649 INFO waiting for laravel-worker_00 to die
+2025-05-20 14:51:37,196 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 14:51:56,639 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 14:51:56,640 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 14:51:56,646 INFO supervisord started with pid 1
+2025-05-20 14:51:57,661 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 14:51:58,663 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 14:56:00,963 WARN received SIGTERM indicating exit request
+2025-05-20 14:56:00,966 INFO waiting for laravel-worker_00 to die
+2025-05-20 14:56:01,720 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 14:58:57,795 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 14:58:57,795 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 14:58:57,805 INFO supervisord started with pid 1
+2025-05-20 14:58:58,805 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 14:58:59,808 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 15:02:34,075 WARN received SIGTERM indicating exit request
+2025-05-20 15:02:34,076 INFO waiting for laravel-worker_00 to die
+2025-05-20 15:02:34,607 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 15:02:53,967 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 15:02:53,968 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 15:02:53,974 INFO supervisord started with pid 1
+2025-05-20 15:02:54,986 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 15:02:55,992 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 15:18:57,151 WARN received SIGTERM indicating exit request
+2025-05-20 15:18:57,152 INFO waiting for laravel-worker_00 to die
+2025-05-20 15:18:58,064 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 15:47:30,343 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 15:47:30,343 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 15:47:30,354 INFO supervisord started with pid 1
+2025-05-20 15:47:31,366 INFO spawned: 'laravel-worker_00' with pid 82
+2025-05-20 15:47:32,371 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 16:01:07,679 INFO exited: laravel-worker_00 (exit status 0; expected)
+2025-05-20 16:01:08,691 INFO spawned: 'laravel-worker_00' with pid 87
+2025-05-20 16:01:09,700 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 16:05:48,468 INFO exited: laravel-worker_00 (exit status 0; expected)
+2025-05-20 16:05:49,471 INFO spawned: 'laravel-worker_00' with pid 92
+2025-05-20 16:05:50,474 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 16:12:56,053 WARN received SIGTERM indicating exit request
+2025-05-20 16:12:56,055 INFO waiting for laravel-worker_00 to die
+2025-05-20 16:12:57,037 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 16:15:58,584 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 16:15:58,584 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 16:15:58,597 INFO supervisord started with pid 1
+2025-05-20 16:15:59,609 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 16:16:00,613 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 16:29:55,282 WARN received SIGTERM indicating exit request
+2025-05-20 16:29:55,284 INFO waiting for laravel-worker_00 to die
+2025-05-20 16:29:56,043 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 16:34:51,052 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 16:34:51,052 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 16:34:51,059 INFO supervisord started with pid 1
+2025-05-20 16:34:52,068 INFO spawned: 'laravel-worker_00' with pid 38
+2025-05-20 16:34:53,081 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 16:38:20,956 INFO exited: laravel-worker_00 (exit status 0; expected)
+2025-05-20 16:38:21,963 INFO spawned: 'laravel-worker_00' with pid 43
+2025-05-20 16:38:22,971 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 16:44:22,477 WARN received SIGTERM indicating exit request
+2025-05-20 16:44:22,479 INFO waiting for laravel-worker_00 to die
+2025-05-20 16:44:23,362 INFO stopped: laravel-worker_00 (exit status 0)
+2025-05-20 16:47:34,013 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2025-05-20 16:47:34,014 INFO Included extra file "/etc/supervisor/conf.d/laravel-worker.conf" during parsing
+2025-05-20 16:47:34,022 INFO supervisord started with pid 1
+2025-05-20 16:47:35,029 INFO spawned: 'laravel-worker_00' with pid 40
+2025-05-20 16:47:36,032 INFO success: laravel-worker_00 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2025-05-20 16:59:32,963 WARN received SIGTERM indicating exit request
+2025-05-20 16:59:32,966 INFO waiting for laravel-worker_00 to die
+2025-05-20 16:59:33,568 INFO stopped: laravel-worker_00 (exit status 0)

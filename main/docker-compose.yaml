@@ -1,0 +1,51 @@
+
+services:
+  main:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    volumes:
+      - .:/var/www/html
+    depends_on:
+      -  main_db
+    networks:
+      - app
+  main_db:
+    image: postgres
+    restart: always
+    ports:
+      - "5432:5432"
+    env_file: .env
+    volumes:
+    #   - ./database/scripts/:/docker-entrypoint-initdb.d/
+        - main_db_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_DATABASE}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -p ${DB_PORT} -U ${DB_USERNAME} -d ${DB_DATABASE}"]
+      start_period: 0s
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - app
+  queue-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: php artisan queue:work rabbitmq --sleep=3 --tries=3
+    restart: always
+    depends_on:
+      - main_db
+    networks:
+      - app
+networks:
+  app:
+
+volumes:
+  main_db_data:
+
